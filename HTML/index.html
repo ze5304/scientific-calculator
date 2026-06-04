@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> complete Scientific Calculator</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="calculator">
+            <div class="display">
+                <div class="previous-operand" id="previousOperand"></div>
+                <div class="current-operand" id="currentOperand">0</div>
+            </div>
+
+    
+            <div class="mode-switch">
+                <button class="mode-btn active" data-mode="basic">BASIC</button>
+                <button class="mode-btn" data-mode="scientific">SCIENTIFIC</button>
+            </div>
+
+        
+            <div class="buttons basic-buttons">
+                <button class="btn btn-clear" data-action="clear">AC</button>
+                <button class="btn btn-delete" data-action="delete">DEL</button>
+                <button class="btn btn-percent" data-action="percent">%</button>
+                <button class="btn btn-operator" data-operator="/">÷</button>
+
+                <button class="btn btn-number" data-number="7">7</button>
+                <button class="btn btn-number" data-number="8">8</button>
+                <button class="btn btn-number" data-number="9">9</button>
+                <button class="btn btn-operator" data-operator="*">×</button>
+
+                <button class="btn btn-number" data-number="4">4</button>
+                <button class="btn btn-number" data-number="5">5</button>
+                <button class="btn btn-number" data-number="6">6</button>
+                <button class="btn btn-operator" data-operator="-">-</button>
+
+                <button class="btn btn-number" data-number="1">1</button>
+                <button class="btn btn-number" data-number="2">2</button>
+                <button class="btn btn-number" data-number="3">3</button>
+                <button class="btn btn-operator" data-operator="+">+</button>
+
+                <button class="btn btn-number zero" data-number="0">0</button>
+                <button class="btn btn-number" data-number=".">.</button>
+                <button class="btn btn-equals" data-action="equals">=</button>
+                <!-- ሞጁለስ ቁልፍ - እዚህ ተጨምሯል! -->
+                <button class="btn btn-operator" data-operator="mod">mod</button>
+            </div>
+
+            <div class="buttons scientific-buttons hidden">
+                <button class="btn btn-scientific" data-scientific="sin">sin</button>
+                <button class="btn btn-scientific" data-scientific="cos">cos</button>
+                <button class="btn btn-scientific" data-scientific="tan">tan</button>
+                <button class="btn btn-scientific" data-scientific="asin">sin⁻¹</button>
+                
+                <button class="btn btn-scientific" data-scientific="acos">cos⁻¹</button>
+                <button class="btn btn-scientific" data-scientific="atan">tan⁻¹</button>
+                <button class="btn btn-scientific" data-scientific="log">log₁₀</button>
+                <button class="btn btn-scientific" data-scientific="ln">ln</button>
+                
+                <button class="btn btn-scientific" data-scientific="sqrt">√</button>
+                <button class="btn btn-scientific" data-scientific="cbrt">∛</button>
+                <button class="btn btn-scientific" data-scientific="square">x²</button>
+                <button class="btn btn-scientific" data-scientific="cube">x³</button>
+                
+                <button class="btn btn-scientific" data-scientific="power">xʸ</button>
+                <button class="btn btn-scientific" data-scientific="exp">eˣ</button>
+                <button class="btn btn-scientific" data-scientific="factorial">n!</button>
+                <button class="btn btn-scientific" data-scientific="reciprocal">1/x</button>
+                
+                <button class="btn btn-scientific" data-scientific="abs">|x|</button>
+                <button class="btn btn-scientific" data-scientific="floor">⌊x⌋</button>
+                <button class="btn btn-scientific" data-scientific="ceil">⌈x⌉</button>
+                <button class="btn btn-scientific" data-scientific="round">round</button>
+                
+                <button class="btn btn-scientific" data-scientific="e">e</button>
+                <button class="btn btn-scientific" data-scientific="pi">π</button>
+                <button class="btn btn-scientific" data-scientific="rad">Rad</button>
+                <button class="btn btn-scientific" data-scientific="deg">Deg</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>

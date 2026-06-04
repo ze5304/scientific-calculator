@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.calculator-container {
+    width: 100%;
+    max-width: 550px;
+}
+
+.calculator {
+    background: #1a1a2e;
+    border-radius: 25px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+    padding: 20px;
+}
+
+.display {
+    background: #0f0f1a;
+    color: white;
+    padding: 25px 20px;
+    text-align: right;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    min-height: 120px;
+    word-wrap: break-word;
+    word-break: break-all;
+}
+
+.previous-operand {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 1rem;
+    margin-bottom: 10px;
+    min-height: 24px;
+}
+
+.current-operand {
+    color: white;
+    font-size: 2.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.mode-switch {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.mode-btn {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    background: #2a2a3e;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.mode-btn.active {
+    background: #4a6fa5;
+    color: white;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.scientific-buttons {
+    margin-top: 15px;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.hidden {
+    display: none;
+}
+
+.btn {
+    padding: 15px 10px;
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: #2a2a3e;
+    color: white;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.1);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn-number {
+    background: #2d2d42;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.btn-operator {
+    background: #4a6fa5;
+    color: white;
+    font-size: 1.3rem;
+}
+
+.btn-clear {
+    background: #e74c3c;
+    color: white;
+}
+
+.btn-delete {
+    background: #f39c12;
+    color: white;
+}
+
+.btn-equals {
+    background: #27ae60;
+    color: white;
+    font-size: 1.3rem;
+}
+
+.btn-percent {
+    background: #2a2a3e;
+}
+
+.btn-scientific {
+    background: #3d3d5c;
+    font-size: 0.9rem;
+    font-weight: normal;
+}
+
+.zero {
+    grid-column: span 2;
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+}
+
+.error {
+    animation: shake 0.3s ease;
+    background: #e74c3c;
+}
+
+@media (max-width: 500px) {
+    .calculator { padding: 15px; }
+    .btn { padding: 12px 8px; font-size: 0.85rem; }
+    .current-operand { font-size: 1.8rem; }
+    .btn-scientific { font-size: 0.75rem; }
+}
